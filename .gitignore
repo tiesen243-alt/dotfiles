@@ -5,21 +5,16 @@ assets/wallpapers/*.png
 # ignore log files
 *.log
 
-# Matugen generated files
-**/colors.*
-btop/themes/matugen.theme
-hypr/hyprtoolkit.conf
-lazygit/config.yml
-matugen/preview.html
-
 # Noctalia generated files
 **/noctalia*
 
+# vscode
+Code/*
+!Code/User
+
 # misc
-Thunar/accels.scm
 git/config.local
-gtk-3.0/bookmarks
+gtk-*/bookmarks
 nvim/nvim-pack-lock.json
-quickshell/.qmlls.ini
 *.bak
 

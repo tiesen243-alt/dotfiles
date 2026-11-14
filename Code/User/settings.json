@@ -30,7 +30,6 @@
   "explorer.compactFolders": false,
   "explorer.confirmDragAndDrop": false,
   "explorer.confirmDelete": false,
-
   "window.zoomLevel": 1,
   "window.titleBarStyle": "native",
 
@@ -44,7 +43,7 @@
   "editor.matchBrackets": "near",
   "editor.parameterHints.enabled": false,
   "editor.lightbulb.enabled": "off",
-  "editor.hover.enabled": false,
+  "editor.hover.enabled": "off",
   "files.trimTrailingWhitespace": true,
   "files.insertFinalNewline": true,
 
@@ -79,5 +78,6 @@
   "extensions.ignoreRecommendations": true,
 
   "editor.defaultFormatter": "esbenp.prettier-vscode",
-  "github.copilot.nextEditSuggestions.enabled": true
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "files.autoSave": "afterDelay"
 }

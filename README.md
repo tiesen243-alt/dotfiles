@@ -118,13 +118,13 @@ Back up any existing configuration before creating the symlinks:
 
 ```bash
 mkdir -p ~/.config.bak
-mv ~/.config/{Thunar,btop,fastfetch,git,gtk-3.0,gtk-4.0,hypr,kitty,lsd,niri,noctalia,nvim,zsh} ~/.config.bak/ 2>/dev/null || true
+mv ~/.config/{Code,btop,fastfetch,git,gtk-3.0,gtk-4.0,hypr,kitty,lsd,niri,noctalia,nvim,zsh} ~/.config.bak/ 2>/dev/null || true
 ```
 
 Create the configuration symlinks:
 
 ```bash
-ln -s ~/dotfiles/{Thunar,btop,fastfetch,git,gtk-3.0,gtk-4.0,hypr,kitty,lsd,niri,noctalia,nvim,zsh} ~/.config
+ln -s ~/dotfiles/{Code,btop,fastfetch,git,gtk-3.0,gtk-4.0,hypr,kitty,lsd,niri,noctalia,nvim,zsh} ~/.config
 ```
 
 Configure `ZDOTDIR`:

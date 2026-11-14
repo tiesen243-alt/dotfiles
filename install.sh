@@ -574,7 +574,7 @@ fi
 section "CONFIGURATION BACKUP"
 
 config_items=(
-    Thunar
+    Code
     btop
     fastfetch
     git

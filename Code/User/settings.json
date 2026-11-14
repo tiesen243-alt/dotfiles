@@ -1,8 +1,12 @@
 {
-  "editor.fontFamily": "GeistMono Nerd Font",
+  "editor.fontFamily": "GeistMono Nerd Font, Consolas, monospace",
+  "editor.fontSize": 14,
   "editor.fontLigatures": true,
-  "editor.lineHeight": 2.0,
+  "editor.lineHeight": 1.5,
   "terminal.integrated.fontLigatures.featureSettings": "\"calt\" on, \"liga\" on, \"ss11\" on, \"zero\" on",
+  "terminal.integrated.gpuAcceleration": "off",
+
+  "files.autoSave": "afterDelay",
 
   "editor.tokenColorCustomizations": {
     "textMateRules": [{ "scope": "comment", "settings": { "fontStyle": "italic" } }]
@@ -64,19 +68,14 @@
   "editor.overviewRulerBorder": false,
   "editor.hideCursorInOverviewRuler": true,
 
-  "editor.quickSuggestions": {
-    "other": "on",
-    "comments": "off",
-    "strings": "off"
-  },
-  "editor.suggestOnTriggerCharacters": false,
+  "editor.suggestOnTriggerCharacters": true,
   "editor.tabCompletion": "on",
   "editor.snippetSuggestions": "top",
-  "emmet.triggerExpansionOnTab": true,
-  "update.mode": "none",
-  "extensions.ignoreRecommendations": true,
+
+  "github.copilot.nextEditSuggestions.enabled": true,
 
   "editor.defaultFormatter": "oxc.oxc-vscode",
-  "github.copilot.nextEditSuggestions.enabled": true,
-  "files.autoSave": "afterDelay"
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff"
+  }
 }

@@ -2,11 +2,10 @@
   "editor.fontFamily": "GeistMono Nerd Font",
   "editor.fontLigatures": true,
   "editor.lineHeight": 2.0,
+  "terminal.integrated.fontLigatures.featureSettings": "\"calt\" on, \"liga\" on, \"ss11\" on, \"zero\" on",
 
   "editor.tokenColorCustomizations": {
-    "textMateRules": [
-      { "scope": "comment", "settings": { "fontStyle": "italic" } }
-    ]
+    "textMateRules": [{ "scope": "comment", "settings": { "fontStyle": "italic" } }]
   },
 
   "workbench.colorTheme": "Vercel 2024 Dark",
@@ -77,7 +76,7 @@
   "update.mode": "none",
   "extensions.ignoreRecommendations": true,
 
-  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.defaultFormatter": "oxc.oxc-vscode",
   "github.copilot.nextEditSuggestions.enabled": true,
   "files.autoSave": "afterDelay"
 }

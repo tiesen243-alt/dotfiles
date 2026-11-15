@@ -28,7 +28,7 @@ M.setup = function(opts)
   require("core.autocmds")
   require("core.keymaps")
 
-  require("yuki.plugin").setup(opts.plugins)
+  require("yuki.plugin").setup(opts.plugins or {})
   require("yuki.lsp").setup()
   Yuki.format.setup()
 

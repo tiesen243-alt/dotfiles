@@ -24,16 +24,20 @@
       "key": "\u001b[90m├\u001b[36m   OS",
     },
     {
+      "type": "kernel",
+      "key": "\u001b[90m├\u001b[36m   Kernel",
+    },
+    {
       "type": "wm",
       "key": "\u001b[90m├\u001b[36m   DE",
     },
     {
       "type": "terminal",
-      "key": "\u001b[90m├\u001b[36m   Terminal",
+      "key": "\u001b[90m├\u001b[36m   Terminal",
     },
     {
       "type": "shell",
-      "key": "\u001b[90m├\u001b[36m   Shell",
+      "key": "\u001b[90m├\u001b[36m   Shell",
     },
     {
       "type": "editor",
@@ -66,6 +70,10 @@
     {
       "type": "custom",
       "format": "\u001b[90m├────────────────────────────────────────",
+    },
+    {
+      "type": "localip",
+      "key": "\u001b[90m├\u001b[36m 󰈀  Local IP",
     },
     {
       "type": "uptime",

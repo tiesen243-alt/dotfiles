@@ -1,28 +1,15 @@
-require("vim._core.ui2").enable({})
+local config_path = vim.fn.stdpath("config") .. "/config.json"
+local config_file = io.open(config_path, "r")
 
-require("yuki").setup({
-  theme = "vercel",
-  config = {
-    ai_cmp = false,
-    ai_chat = false,
-  },
+local config = {}
+if config_file then
+  local content = config_file:read("*a")
+  config_file:close()
 
-  plugins = {
-    "plugins.coding",
-    "plugins.editor",
-    "plugins.mason",
-    "plugins.ui",
+  local ok, data = pcall(vim.json.decode, content)
+  if ok and type(data) == "table" then
+    config = data
+  end
+end
 
-    "plugins.langs.json",
-    "plugins.langs.lua",
-    "plugins.langs.markdown",
-
-    "plugins.langs.tailwind",
-    "plugins.langs.typescript",
-
-    "plugins.langs.python",
-
-    "plugins.extras.ai",
-    "plugins.extras.oxc",
-  },
-})
+require("yuki").setup(config)

@@ -1,0 +1,8 @@
+{
+  "theme": "vercel",
+  "config": {
+    "ai_cmp": false,
+    "ai_chat": false
+  },
+  "plugins": ["plugins.coding", "plugins.editor", "plugins.mason", "plugins.ui"]
+}

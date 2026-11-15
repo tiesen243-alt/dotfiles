@@ -213,6 +213,13 @@ return {
     },
     pattern = "(.*)%.tsx$",
   },
+  ["root.tsx"] = {
+    files = {
+      "entry%*.ts",
+      "entry%*.tsx",
+    },
+    pattern = "root%.tsx$",
+  },
   ["*.vbproj"] = {
     files = { "*proj%.user", "*%.config", "appsettings%.*", "bundleconfig%.json" },
     pattern = "(.*)%.vbproj$",
@@ -838,6 +845,7 @@ return {
       "unlighthouse*",
       "vercel*",
       "wrangler%.*",
+      "cloudflare%.*",
       "%.commitlint*",
       "%.cspell*",
       "%.dlint%.json",

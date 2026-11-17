@@ -2,7 +2,7 @@ return {
   {
     {
       name = "vercel",
-      src = "https://github.com/tiesen243/vercel.nvim",
+      src = "https://gitlab.com/tiesen243/vercel.nvim",
     },
     opts = function()
       return {

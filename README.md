@@ -124,7 +124,7 @@ mv ~/.config/{Code,btop,fastfetch,git,gtk-3.0,gtk-4.0,hypr,kitty,lsd,niri,noctal
 Create the configuration symlinks:
 
 ```bash
-ln -s ~/dotfiles/{Code,btop,fastfetch,git,gtk-3.0,gtk-4.0,hypr,kitty,lsd,niri,noctalia,nvim,zsh} ~/.config
+ln -sf ~/dotfiles/{Code,btop,fastfetch,git,gtk-3.0,gtk-4.0,hypr,kitty,lsd,niri,noctalia,nvim,zsh} ~/.config
 ```
 
 Configure `ZDOTDIR`:

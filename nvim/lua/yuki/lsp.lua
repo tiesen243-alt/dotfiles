@@ -51,6 +51,14 @@ M.on_attach = function(client, bufnr)
       set = vim.lsp.codelens.enable,
     }):map("<leader>uc")
   end
+
+  if client:supports_method(vim.lsp.protocol.Methods.textDocument_inlineCompletion, bufnr) then
+    vim.lsp.inline_completion.enable(true, { bufnr = bufnr })
+
+    map("<C-Y>", vim.lsp.inline_completion.get, "Accept Inline Completion", "i")
+    map("<M-]>", function() vim.lsp.inline_completion.select({ count = 1 }) end, "Next Suggestion", "i")
+    map("<M-[>", function() vim.lsp.inline_completion.select({ count = -1 }) end, "Previous Suggestion", "i")
+  end
 end
 
 ---@param client vim.lsp.Client

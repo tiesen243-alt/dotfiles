@@ -7,15 +7,15 @@
 /* App-scoped CSS of enabled community GTK extensions; Noctalia maintains this file. */
 @import url("noctalia-extensions.css");
 
-@define-color accent_color #889cc4;
-@define-color accent_bg_color #889cc4;
-@define-color accent_fg_color #1b1d22;
+@define-color accent_color #7580d7;
+@define-color accent_bg_color #7580d7;
+@define-color accent_fg_color #1b1c22;
 
 @define-color destructive_bg_color #fd4663;
-@define-color destructive_fg_color #1b1d22;
+@define-color destructive_fg_color #1b1c22;
 
 @define-color error_bg_color #fd4663;
-@define-color error_fg_color #1b1d22;
+@define-color error_fg_color #1b1c22;
 
 @define-color window_bg_color #000000;
 @define-color window_fg_color #f2f2f3;
@@ -23,23 +23,23 @@
 @define-color view_bg_color #000000;
 @define-color view_fg_color #f2f2f3;
 
-@define-color headerbar_bg_color #0c1118;
+@define-color headerbar_bg_color #0d0f19;
 @define-color headerbar_fg_color #f2f2f3;
 @define-color headerbar_backdrop_color @window_bg_color;
 
-@define-color popover_bg_color #0c1118;
+@define-color popover_bg_color #0d0f19;
 @define-color popover_fg_color #f2f2f3;
 
-@define-color card_bg_color #0c1118;
+@define-color card_bg_color #0d0f19;
 @define-color card_fg_color #f2f2f3;
 
 @define-color dialog_bg_color #000000;
 @define-color dialog_fg_color #f2f2f3;
 
-@define-color overview_bg_color #0c1118;
+@define-color overview_bg_color #0d0f19;
 @define-color overview_fg_color #f2f2f3;
 
-@define-color sidebar_bg_color #0c1118;
+@define-color sidebar_bg_color #0d0f19;
 @define-color sidebar_fg_color #f2f2f3;
 @define-color sidebar_backdrop_color @window_bg_color;
 @define-color sidebar_border_color @window_bg_color;

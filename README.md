@@ -183,7 +183,7 @@ Log out or reboot after adding your user to the `docker` group.
 > Some Neovim plugins require Node.js. I recommend installing it through `vite-plus`:
 >
 > ```bash
-> yay -S --needed vite-plus
+> curl -fsSL https://vite.plus | bash
 > vp env install node@lts
 > ```
 

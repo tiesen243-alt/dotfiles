@@ -22,7 +22,7 @@ return {
         follow_current_file = { enabled = false },
         filtered_items = {
           hide_by_pattern = { "node_modules", "dist", "build" },
-          always_show_by_pattern = { ".env*" },
+          always_show_by_pattern = { ".env*", ".github" },
         },
       },
       window = {

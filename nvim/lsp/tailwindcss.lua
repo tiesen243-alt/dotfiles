@@ -109,6 +109,12 @@ return {
         htmlangular = "html",
         templ = "html",
       },
+      experimental = {
+        classRegex = {
+          { "className%s*:%s*['\"`]([^'\"`]*)['\"`]" },
+          { "\\.class\\(([^)]*)\\)" },
+        },
+      },
     },
   },
   before_init = function(_, config)

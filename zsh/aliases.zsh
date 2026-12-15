@@ -7,7 +7,7 @@ alias v="nvim"
 # ------------    Pacman / Yay      ------------
 if (( $+commands[pacman] )); then
   alias pu='sudo pacman -Syu'
-  alias ps='pacman -Ss'
+  alias pk='pacman -Ss'
   alias pi='sudo pacman -S'
   alias pr='sudo pacman -Rns'
   alias pc='sudo pacman -Rns $(pacman -Qtdq)'
@@ -17,7 +17,7 @@ fi
 
 if (( $+commands[yay] )); then
   alias pu='yay -Syu'
-  alias ps='yay -Ss'
+  alias pk='yay -Ss'
   alias pi='yay -S'
   alias pr='yay -Rns'
   alias pc='yay -Yc'
@@ -25,7 +25,7 @@ fi
 
 if (( $+commands[apt] )); then
   alias pu='sudo apt update && sudo apt upgrade'
-  alias ps='apt search'
+  alias pk='apt search'
   alias pi='sudo apt install'
   alias pr='sudo apt remove --autoremove'
   alias pc='sudo apt autoremove --purge'

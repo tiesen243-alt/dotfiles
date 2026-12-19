@@ -6,31 +6,27 @@ alias v="nvim"
 
 # ------------    Pacman / Yay      ------------
 if (( $+commands[pacman] )); then
-  alias pu='sudo pacman -Syu'
-  alias pk='pacman -Ss'
-  alias pi='sudo pacman -S'
-  alias pr='sudo pacman -Rns'
-  alias pc='sudo pacman -Rns $(pacman -Qtdq)'
-  alias pq='pacman -Qi'
-  alias pl='pacman -Ql'
+  alias pmc='sudo pacman -Rns $(pacman -Qtdq)'
+  alias pmu='sudo pacman -Syu'
+  alias pmr='sudo pacman -Rns'
+  alias pmi='sudo pacman -S'
+  alias pms='pacman -Ss'
 fi
 
 if (( $+commands[yay] )); then
-  alias pu='yay -Syu'
-  alias pk='yay -Ss'
-  alias pi='yay -S'
-  alias pr='yay -Rns'
-  alias pc='yay -Yc'
+  alias pmc='yay -Yc'
+  alias pmu='yay -Syu'
+  alias pmr='yay -Rns'
+  alias pmi='yay -S'
+  alias pms='yay -Ss'
 fi
 
 if (( $+commands[apt] )); then
-  alias pu='sudo apt update && sudo apt upgrade'
-  alias pk='apt search'
-  alias pi='sudo apt install'
-  alias pr='sudo apt remove --autoremove'
-  alias pc='sudo apt autoremove --purge'
-  alias pq='apt show'
-  alias pl='dpkg -L'
+  alias pmc='sudo apt autoremove --purge'
+  alias pmu='sudo apt update && sudo apt upgrade'
+  alias pmr='sudo apt remove --autoremove'
+  alias pmi='sudo apt install'
+  alias pms='apt search'
 fi
 
 # ------------          LS          ------------
